@@ -4,7 +4,7 @@
 
 Бесплатная программа для чёлки Mac. Наведите мышь на чёлку, и откроется панель: снимки с пометками, история буфера, полки для файлов, таймер и напоминания. Окна, вынесенные из панели, прячутся в край экрана. На Mac без чёлки тоже работает.
 
-**[Скачать для Mac](https://zahar603.github.io/zanachka-mac/download/Zanachka.zip)** (версия 1.9) · [Сайт](https://zahar603.github.io/zanachka-mac/)
+**[Скачать для Mac](https://github.com/Zahar603/zanachka-mac/releases/latest/download/Zanachka.zip)** (версия 1.9) · [Сайт](https://zahar603.github.io/zanachka-mac/)
 
 При первом запуске macOS предупредит, что разработчик ей неизвестен. Откройте «Системные настройки» → «Конфиденциальность и безопасность» и нажмите «Всё равно открыть». Нашли ошибку? Напишите в [Issues](https://github.com/Zahar603/zanachka-mac/issues).
 

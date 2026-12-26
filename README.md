@@ -4,7 +4,7 @@
 
 A free notch app for Mac. Point at the notch and a panel opens with annotated screenshots, clipboard history, file shelves, a timer and reminders. Windows you pull out of it tuck into the edge of the screen. It also works on Macs without a notch.
 
-**[Download for Mac](https://zahar603.github.io/zanachka-mac/download/Zanachka.zip)** (version 1.9) · [Website](https://zahar603.github.io/zanachka-mac/en/)
+**[Download for Mac](https://github.com/Zahar603/zanachka-mac/releases/latest/download/Zanachka.zip)** (version 1.9) · [Website](https://zahar603.github.io/zanachka-mac/en/)
 
 macOS will warn at first launch that it doesn’t know the developer. Open System Settings → Privacy & Security and click Open Anyway. Found a bug? Open an [issue](https://github.com/Zahar603/zanachka-mac/issues).
 
